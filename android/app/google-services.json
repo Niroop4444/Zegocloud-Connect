@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "502785258124",
+    "project_id": "zegocloud-connect",
+    "storage_bucket": "zegocloud-connect.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:502785258124:android:7f54f75ec6f6bc870401a9",
+        "android_client_info": {
+          "package_name": "com.example.zegocloud_connect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoZ5r9FMTWxFLcIRsEQptEy5TtDsbwV8s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
